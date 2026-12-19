@@ -1,9 +1,9 @@
 # Homebrew formula for engram (binary `eg`): https://github.com/dmoreq/engram
-# Install: brew install dmoreq/tap/eg
+# Install: brew trust dmoreq/tap && brew install dmoreq/tap/eg
+# Rendered from scripts/homebrew/eg.rb.tmpl in dmoreq/engram by its Release workflow.
 class Eg < Formula
   desc "Offline code graph, anti-reinvention checks, and memory for AI coding agents"
   homepage "https://github.com/dmoreq/engram"
-  version "1.6.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
