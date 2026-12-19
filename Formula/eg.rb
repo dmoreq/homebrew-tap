@@ -8,19 +8,19 @@ class Eg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dmoreq/engram/releases/download/v1.6.0/eg-v1.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b6454fb36630a882a0073b2455dafac274c2bf3e783256f3e3bdb31ebff7cd6e"
+      url "https://github.com/dmoreq/engram/releases/download/v1.6.1/eg-v1.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "b27b15fbca6af58953b7c6babc53b7ef75d1ccf2b27af7d43aa4ea71d2dfb748"
     end
     on_intel do
-      url "https://github.com/dmoreq/engram/releases/download/v1.6.0/eg-v1.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6343ee501e6d45770fcd7313c171e1b0813f0cf6a0d8e38b633afe51138b7679"
+      url "https://github.com/dmoreq/engram/releases/download/v1.6.1/eg-v1.6.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8ee069c40d74d9e26a882f86885ac86de4f3003693d3dfe05c07cdf237d7cd9f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/dmoreq/engram/releases/download/v1.6.0/eg-v1.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "299d4ef5c168b8dac06f0fe382922719a0687f103f28a024a459db685ca31d55"
+      url "https://github.com/dmoreq/engram/releases/download/v1.6.1/eg-v1.6.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a0818dd6484c36f05205d4ec5abdf8664f978568a697cb5f5fd1c1d014457152"
     end
   end
 
